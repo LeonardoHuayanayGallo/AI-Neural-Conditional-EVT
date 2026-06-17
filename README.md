@@ -1,0 +1,37 @@
+# AI-Augmented Extreme Value Theory: Neural Conditional Tail Risk Engine
+
+![Python](https://img.shields.io/badge/Python-3.10+-blue)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Data](https://img.shields.io/badge/Data-yfinance%20free-brightgreen)
+
+## Overview
+
+Extends classical Extreme Value Theory with a machine-learning
+volatility forecaster, producing a regime-aware conditional tail risk
+model, and rigorously tests whether it outperforms both Normal VaR
+and classical GARCH-EVT (McNeil & Frey, 2000) on formal statistical
+backtests — not just on a chart.
+
+Four models, built and backtested out-of-sample:
+1. **Normal VaR** — naive Gaussian baseline
+2. **Static EVT** — fixed GPD tail, never updates
+3. **GARCH-EVT** — classical conditional EVT (GARCH fit via Gaussian QMLE, implemented from scratch)
+4. **Neural-EVT** — AI-augmented: neural net volatility forecaster + same GPD tail framework
+
+## Setup
+
+```bash
+pip install -r requirements.txt
+python3 main.py
+```
+
+## Methodology
+
+Trained 2005–2014 (includes the 2008 crisis), tested strictly
+out-of-sample 2015–2024 (includes COVID 2020, the 2022 rate shock).
+Backtested with the Kupiec (1995) unconditional coverage test and the
+Christoffersen (1998) independence and conditional coverage tests —
+the same tests used in regulatory model validation.
+
+See the accompanying research memo for full methodology, literature
+context, and limitations.
