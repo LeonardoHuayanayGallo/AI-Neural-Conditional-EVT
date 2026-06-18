@@ -32,6 +32,3 @@ out-of-sample 2015–2024 (includes COVID 2020, the 2022 rate shock).
 Backtested with the Kupiec (1995) unconditional coverage test and the
 Christoffersen (1998) independence and conditional coverage tests —
 the same tests used in regulatory model validation.
-
-See the accompanying research memo for full methodology, literature
-context, and limitations.
