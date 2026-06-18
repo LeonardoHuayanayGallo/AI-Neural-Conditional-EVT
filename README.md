@@ -4,6 +4,12 @@
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Data](https://img.shields.io/badge/Data-yfinance%20free-brightgreen)
 
+
+Hi there 👋
+
+This project asks a direct question rather than assuming the answer: does conditioning Extreme Value Theory on a neural network actually improve tail risk forecasts over a classical GARCH model? I built both, backtested them with the same regulatory-standard tests banks use, and reported what I found — including where the AI model didn't win. The full research memo is in this repo.
+
+
 ## Overview
 
 Extends classical Extreme Value Theory with a machine-learning
